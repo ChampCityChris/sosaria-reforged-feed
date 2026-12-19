@@ -1,16 +1,16 @@
 {
-  "ArtifactBytes": 18463321,
-  "ArtifactSha256": "53f8ca778ee08f0b6012d851b49086cadecbf3d00fc90bc667c551d7766a0634",
-  "ArtifactUri": "https://api.github.com/repos/ChampCityChris/sosaria-reforged-feed/contents/launcher/0.1.0-alpha.7.74%2B77e6629ddf1fa7996525919ff668e214cc7611c4/SRLauncher-0.1.0-alpha.7.74-win-x86.zip",
-  "BuildId": "0.1.0-alpha.7.74+77e6629ddf1fa7996525919ff668e214cc7611c4",
-  "CanonicalCommit": "77e6629ddf1fa7996525919ff668e214cc7611c4",
+  "ArtifactBytes": 18470254,
+  "ArtifactSha256": "990a56ad2e9a74f94955c7781d7585d2a6f0dabc503d118b0b40a71773215949",
+  "ArtifactUri": "https://api.github.com/repos/ChampCityChris/sosaria-reforged-feed/contents/launcher/0.1.0-alpha.7.80%2Bb709932718c383bf43bc7b074495b572d2dbc1fe/SRLauncher-0.1.0-alpha.7.80-win-x86.zip",
+  "BuildId": "0.1.0-alpha.7.80+b709932718c383bf43bc7b074495b572d2dbc1fe",
+  "CanonicalCommit": "b709932718c383bf43bc7b074495b572d2dbc1fe",
   "CanonicalRemote": "https://forgejo.atomic-forge.net/champcity-repos/sosaria-reforged.git",
   "Channel": "dev",
   "MaximumFeedSchema": 1,
   "MinimumFeedSchema": 1,
   "Prerelease": true,
-  "PublishedUtc": "2026-11-05T17:57:45.286Z",
+  "PublishedUtc": "2026-12-19T04:10:27.620Z",
   "ReleaseNotes": "Unsigned development build; FIELD ACCEPTANCE PENDING.",
   "SchemaVersion": 1,
-  "LauncherVersion": "0.1.0-alpha.7.74"
+  "LauncherVersion": "0.1.0-alpha.7.80"
 }
